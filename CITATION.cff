@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "AdapDTI: Adaptive Uncertainty-Aware Tri-Modal Drug-Target Interaction Prediction"
+authors:
+  - family-names: "Mondal"
+    given-names: "Proloy Kumar"
+version: 1.0.0
+date-released: 2026-01-01
+license: MIT
+repository-code: "https://github.com/<your-username>/AdapDTI"

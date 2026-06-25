@@ -1,19 +1,4 @@
-"""
-╔══════════════════════════════════════════════════════════════════════╗
-║   AdapDTI: Adaptive Uncertainty-Aware Tri-Modal DTI Prediction        ║
-║   Single-file implementation for the DAVIS dataset                    ║
-║                                                                      ║
-║   Novel contributions vs TriDTI:                                     ║
-║   1. Instance-Adaptive Modality Gating                               ║
-║   2. Asymmetric Interaction-Aware Cross-Attention                    ║
-║   3. Evidential Uncertainty Prediction                              ║
-║   4. Focal Contrastive Learning                                      ║
-║   5. Gate Diversity Loss                                             ║
-║                                                                      ║
-║   Usage:                                                             ║
-║     python adapdti.py                                                ║
-╚══════════════════════════════════════════════════════════════════════╝
-"""
+
 
 # ── Imports ────────────────────────────────────────────────────────────
 import os

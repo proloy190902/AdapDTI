@@ -120,13 +120,6 @@ checkpoints/
 └── training_history.csv    # per-epoch train/val metrics
 ```
 
-## Results
-
-> Fill in with your own runs. Reproduce by running `python adapdti.py` on each fold.
-
-| Dataset | AUROC | AUPRC | F1 | Accuracy | Mean Uncertainty |
-|---------|:-----:|:-----:|:--:|:--------:|:----------------:|
-| DAVIS (fold 0) | — | — | — | — | — |
 
 ## Project Structure
 
@@ -148,14 +141,7 @@ AdapDTI/
 
 If you use this code, please cite:
 
-```bibtex
-@software{mondal_adapdti,
-  author  = {Mondal, Proloy Kumar},
-  title   = {AdapDTI: Adaptive Uncertainty-Aware Tri-Modal Drug-Target Interaction Prediction},
-  year    = {2026},
-  url     = {https://github.com/<your-username>/AdapDTI}
-}
-```
+
 
 ## License
 
